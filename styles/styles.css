@@ -5,9 +5,17 @@
     padding: 0;
     box-sizing: border-box;
 }
-body {
-    font-family:'Oswald', sans-serif;
+header{
+    background-color: #303030;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 35px;
 }
-h1{
-    font-family: 'Monserrat', sans-serif;
+
+.lupa{
+    width: 25px;
+}
+.Logo{
+    width: 100px;
 }
